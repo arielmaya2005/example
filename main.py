@@ -31,6 +31,7 @@ def create_table():
         last_name varchar(200) unique not null
         );"""
     try:
+        cursor.execute('create database if not exists example;')
         cursor.execute('use example;')
         cursor.execute(sql_quary)
         connection.commit()
@@ -94,11 +95,6 @@ def update_user(details:UpdateDetails):
         print("successs")
     finally:
         cursor.close()
-    
-    
-    
-    
-    
           
 @app.delete('/delete',status_code=status.HTTP_200_OK)
 def delete_user(id:int):
@@ -115,7 +111,9 @@ def delete_user(id:int):
     finally:
         cursor.close()
         
-        
+
+if __name__ == "__main__":
+    create_table()
         
         
     
