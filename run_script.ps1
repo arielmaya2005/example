@@ -38,7 +38,7 @@ write-host "Now to run me use UI Swagger in.."
 write-host "http://127.0.0.1:8000/docs"
 write-host "=================================="
 
-uvicorn server:app --reload
+uvicorn main:app --reload
 
 
 
