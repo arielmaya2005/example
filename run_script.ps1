@@ -24,7 +24,7 @@ write-host "OK✅"
 write-host "=================================="
 write-host "Building the databases & tables....."
 write-host "=================================="
-python ./server.py
+python ./main.py
 write-host "OK✅"
 
 
